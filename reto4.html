@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto #4 - 4 Columnas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="https://www.ucenfotec.ac.cr/favicon.ico">
+    <style>
+        .reto-header {
+            background: linear-gradient(135deg, #ffc107, #fd7e14);
+            color: white;
+            padding: 1.5rem 0;
+            margin-bottom: 3rem;
+        }
+        .btn-volver {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            border-radius: 50px;
+            padding: 12px 25px;
+        }
+        .card-4col {
+            background: white;
+            padding: 2rem 1.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            height: 100%;
+            transition: all 0.3s;
+            border-bottom: 4px solid transparent;
+        }
+        .card-4col:hover {
+            transform: translateY(-10px);
+            border-bottom-color: #ffc107;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        .icono-4col {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            color: #ffc107;
+        }
+        .card-4col h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+        .card-4col p {
+            color: #666;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <header class="reto-header">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="h2 mb-0">RETO #4 - 4 Columnas</h1>
+                <a href="index.html" class="btn btn-light">← Volver al Menú</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <h2 class="text-center display-4 mb-5">Áreas de Especialización</h2>
+        
+        <div class="row g-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card-4col">
+                    <i class="fas fa-code icono-4col"></i>
+                    <h3>Desarrollo Web</h3>
+                    <p>Especialización en frontend y backend con las tecnologías más demandadas del mercado laboral.</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card-4col">
+                    <i class="fas fa-database icono-4col"></i>
+                    <h3>Ciencia de Datos</h3>
+                    <p>Análisis de datos, machine learning e inteligencia artificial para la toma de decisiones.</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card-4col">
+                    <i class="fas fa-shield-alt icono-4col"></i>
+                    <h3>Ciberseguridad</h3>
+                    <p>Protección de activos digitales, ethical hacking y seguridad en redes empresariales.</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="card-4col">
+                    <i class="fas fa-cloud icono-4col"></i>
+                    <h3>Cloud Computing</h3>
+                    <p>Arquitectura en la nube con AWS, Azure y Google Cloud para empresas modernas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">Reto #4 - Sección de 4 Columnas | Elaborado por: Daniel Ramirez Orozco</p>
+        </div>
+    </footer>
+
+    <a href="index.html" class="btn btn-warning btn-volver">← Volver al Menú</a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

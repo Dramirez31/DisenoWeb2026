@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto #1 - Diagramación 2 Columnas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://www.ucenfotec.ac.cr/favicon.ico">
+    <style>
+        .reto-header {
+            background-color: #003366;
+            color: white;
+            padding: 1rem 0;
+            margin-bottom: 2rem;
+        }
+        .btn-volver {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            padding: 10px 20px;
+            border-radius: 50px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        .img-columna {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .contenido-columna {
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 15px;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header class="reto-header">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="h2 mb-0">RETO #1 - Diagramación Columnar 2</h1>
+                <a href="index.html" class="btn btn-light">← Volver al Menú</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <div class="row align-items-center g-5">
+            <div class="col-12 col-lg-6">
+                <div class="contenido-columna">
+                    <h2 class="display-5 mb-4">Tecnología Educativa</h2>
+                    <p class="lead">La Universidad Cenfotec está revolucionando la educación en Costa Rica con programas innovadores en tecnología y computación. Nuestro enfoque práctico prepara a los estudiantes para los desafíos del mundo real.</p>
+                    <p>Con más de 20 años de experiencia, hemos formado a más de 5,000 profesionales que hoy lideran el sector tecnológico en el país. Nuestros graduados trabajan en empresas como Intel, Microsoft, Amazon y Google.</p>
+                    <a href="https://moodle.ucenfotec.ac.cr/" class="btn btn-primary btn-lg mt-3" target="_blank">Conoce más →</a>
+                </div>
+            </div>
+            <div class="col-12 col-lg-6">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1471&q=80" alt="Estudiantes en clase" class="img-columna">
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">Reto #1 - Elaborado por: Daniel Ramirez Orozco </p>
+        </div>
+    </footer>
+
+    <a href="index.html" class="btn btn-primary btn-volver">← Volver</a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

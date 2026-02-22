@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto #10 - Diagramación Blog</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://www.ucenfotec.ac.cr/favicon.ico">
+    <style>
+        .reto-header {
+            background: linear-gradient(135deg, #7952b3, #6f42c1);
+            color: white;
+            padding: 1.5rem 0;
+            margin-bottom: 3rem;
+        }
+        .btn-volver {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            border-radius: 50px;
+            padding: 12px 25px;
+        }
+        .blog-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .blog-header h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+            color: #7952b3;
+        }
+        .blog-header p {
+            font-size: 1.2rem;
+            color: #666;
+        }
+        .blog-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            height: 100%;
+            transition: transform 0.3s;
+        }
+        .blog-card:hover {
+            transform: translateY(-10px);
+        }
+        .blog-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .blog-card-body {
+            padding: 1.5rem;
+        }
+        .blog-card h3 {
+            color: #333;
+            margin-bottom: 1rem;
+        }
+        .blog-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .btn-verde {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            margin-right: 10px;
+        }
+        .btn-verde:hover {
+            background-color: #218838;
+            color: white;
+            transform: translateY(-2px);
+        }
+        .btn-azul {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-azul:hover {
+            background-color: #0069d9;
+            color: white;
+            transform: translateY(-2px);
+        }
+        .sidebar-card {
+            background-color: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        .sidebar-card h3 {
+            color: #495057;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #dee2e6;
+            padding-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="reto-header">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="h2 mb-0">RETO #10 - Diagramación Blog</h1>
+                <a href="index.html" class="btn btn-light">← Volver al Menú</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <div class="blog-header">
+            <h1>Blog Tecnológico</h1>
+            <p>Artículos, noticias y recursos sobre tecnología y educación</p>
+        </div>
+        
+        <div class="row">
+            <!-- Columna Principal -->
+            <div class="col-12 col-lg-8">
+                <div class="row">
+                    <div class="col-12 mb-4">
+                        <div class="blog-card">
+                            <img src="https://images.pexels.com/photos/5380664/pexels-photo-5380664.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Ciberseguridad">
+                            <div class="blog-card-body">
+                                <h3>La importancia de la ciberseguridad en 2024</h3>
+                                <p>Con el aumento de los ataques cibernéticos, las empresas costarricenses están invirtiendo más en proteger sus datos. Descubre las principales tendencias en seguridad informática y cómo puedes prepararte para enfrentar las amenazas digitales actuales.</p>
+                                <!-- OPCIÓN 1: PDF de ejemplo desde Internet -->
+                                <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" class="btn-verde" target="_blank">📥 Ver PDF de ejemplo</a>
+                                
+                                <!-- OPCIÓN 2: Generar PDF en blanco (JavaScript) -->
+                                <button onclick="generarPDF('ciberseguridad')" class="btn-verde">📄 Generar PDF</button>
+                                
+                                <a href="https://ucenfotec.ac.cr" class="btn-azul" target="_blank">🔗 Ver más</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 mb-4">
+                        <div class="blog-card">
+                            <img src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="IA">
+                            <div class="blog-card-body">
+                                <h3>Inteligencia Artificial en la educación superior</h3>
+                                <p>Las universidades están adoptando la IA para personalizar el aprendizaje. Conoce cómo la Universidad Cenfotec está implementando herramientas de inteligencia artificial para mejorar la experiencia educativa de sus estudiantes.</p>
+                                <!-- PDF de ejemplo -->
+                                <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" class="btn-verde" target="_blank">📥 Ver PDF de ejemplo</a>
+                                <button onclick="generarPDF('ia')" class="btn-verde">📄 Generar PDF</button>
+                                <a href="https://ucenfotec.ac.cr" class="btn-azul" target="_blank">🔗 Ver más</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Barra Lateral -->
+            <div class="col-12 col-lg-4">
+                <div class="sidebar-card">
+                    <h3>Artículos Destacados</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-3 pb-2 border-bottom">
+                            <strong>Desarrollo Web en 2024</strong>
+                            <p class="mb-2">Tendencias y tecnologías que dominarán el mercado</p>
+                            <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" class="btn-verde btn-sm" target="_blank">📥 PDF</a>
+                        </li>
+                        <li class="mb-3">
+                            <strong>Cloud Computing</strong>
+                            <p class="mb-2">Beneficios de migrar a la nube</p>
+                            <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" class="btn-verde btn-sm" target="_blank">📥 PDF</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="sidebar-card">
+                    <h3>Recursos Útiles</h3>
+                    <div class="d-grid gap-2">
+                        <a href="https://ucenfotec.ac.cr" class="btn-azul" target="_blank">🏛️ Visitar Universidad</a>
+                        <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" class="btn-verde" target="_blank">📚 Catálogo de cursos (PDF)</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">Reto #10 - Diagramación de Blog | Elaborado por: Daniel Ramirez Orozco</p>
+        </div>
+    </footer>
+
+    <a href="index.html" class="btn btn-primary btn-volver">← Volver al Menú</a>
+    
+    <!-- Script para generar PDFs en blanco -->
+    <script>
+        function generarPDF(tema) {
+            // Crear un enlace de descarga
+            const contenido = tema === 'ciberseguridad' 
+                ? `INFORME DE CIBERSEGURIDAD 2024\n\nEste es un documento generado automáticamente.\n\nTítulo: La importancia de la ciberseguridad en 2024\nAutor: Universidad Cenfotec\nFecha: ${new Date().toLocaleDateString()}\n\nContenido:\n- Estadísticas de ataques cibernéticos\n- Medidas de protección\n- Recomendaciones para empresas\n- Marco legal en Costa Rica`
+                : `INFORME DE INTELIGENCIA ARTIFICIAL 2024\n\nEste es un documento generado automáticamente.\n\nTítulo: IA en la educación superior\nAutor: Universidad Cenfotec\nFecha: ${new Date().toLocaleDateString()}\n\nContenido:\n- Aplicaciones de IA en educación\n- Herramientas disponibles\n- Casos de éxito\n- Futuro de la IA en universidades`;
+            
+            // Crear blob y descargar
+            const blob = new Blob([contenido], { type: 'text/plain' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `informe-${tema}-2024.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            window.URL.revokeObjectURL(url);
+            
+            alert(`📄 Descargando informe sobre ${tema === 'ciberseguridad' ? 'ciberseguridad' : 'inteligencia artificial'} (formato TXT)`);
+        }
+    </script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
