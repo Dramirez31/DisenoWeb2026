@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juguetería - Promociones</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/reglas.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-danger">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-3" href="index.html">🧸 Juguetería "Juguemos Juntos"</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="catalogo.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="productos.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link text-white active bg-warning rounded px-2" href="promociones.html">Promociones</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="faq.html">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="ubicacion.html">Ubicación</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h1 class="text-center text-danger mb-4">Ofertas y Promociones </h1>
+        <p class="text-center mb-5">¡Aprovecha estos descuentos imperdibles! Stock limitado.</p>
+
+        <!-- Tarjetas de ofertas -->
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card border-danger tarjeta-animada">
+                    <div class="card-header bg-danger text-white text-center">
+                        <h3 class="mb-0"> OFERTA FLASH</h3>
+                    </div>
+                    <img src="https://static.vecteezy.com/system/resources/previews/006/921/876/non_2x/flash-deal-banner-flat-design-illustration-vector.jpg" class="card-img-top" alt="Oferta">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">¡50% de descuento!</h5>
+                        <p class="card-text">En todos los peluches tamaño gigante</p>
+                        <p class="text-decoration-line-through text-muted">$29.990</p>
+                        <p class="text-danger fw-bold fs-3">$14.990</p>
+                        <button class="btn btn-danger w-100" data-bs-toggle="modal" data-bs-target="#ofertaFlash">Comprar ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card border-warning tarjeta-animada">
+                    <div class="card-header bg-warning text-dark text-center">
+                        <h3 class="mb-0"> 2x1</h3>
+                    </div>
+                    <img src="https://i.pinimg.com/736x/73/f3/a1/73f3a18d6d387889db0997472ebb5e76.jpg" class="card-img-top" alt="2x1">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Lleva 2 y paga 1</h5>
+                        <p class="card-text">En juegos de mesa seleccionados</p>
+                        <p class="text-danger fw-bold fs-3">Desde $9.990</p>
+                        <button class="btn btn-warning w-100" data-bs-toggle="modal" data-bs-target="#oferta2x1">Ver productos</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card border-success tarjeta-animada">
+                    <div class="card-header bg-success text-white text-center">
+                        <h3 class="mb-0">ENVÍO GRATIS</h3>
+                    </div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRZheVUe3fVDWVPAskV8nWBCzpLWm7-fMtcw&s" class="card-img-top" alt="Envío gratis">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Envío gratis a regiones</h5>
+                        <p class="card-text">En compras superiores a $50.000</p>
+                        <p class="text-success fw-bold fs-3">Gratis</p>
+                        <button class="btn btn-success w-100" data-bs-toggle="modal" data-bs-target="#ofertaEnvio">Ver términos</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Video responsivo YouTube -->
+        <h2 class="text-center mt-5 mb-4">Video promocional</h2>
+        <div class="ratio ratio-16x9">
+            <iframe 
+                src="https://www.youtube.com/embed/PWgU9zJHD6Q" 
+                title="Video promocional juguetería" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <!-- Lista de productos en oferta (cuadro de lista) -->
+        <h2 class="text-center mt-5 mb-4">Productos en oferta</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="list-group">
+                    <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                        🧸 Osito Teddy Gigante
+                        <span class="badge bg-danger rounded-pill">-50%</span>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                        🏎️ Auto RC Turbo
+                        <span class="badge bg-danger rounded-pill">-30%</span>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                        🧩 Rompecabezas 3D
+                        <span class="badge bg-danger rounded-pill">-40%</span>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                        🎨 Kit Arte Deluxe
+                        <span class="badge bg-danger rounded-pill">-35%</span>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                        🤖 Robot Programable
+                        <span class="badge bg-danger rounded-pill">-25%</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODALES -->
+    <div class="modal fade" id="ofertaFlash" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title">Oferta Flash - 50% OFF</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>¡Aprovecha el 50% de descuento en todos los peluches gigantes!</p>
+                    <p>Código promocional: <strong>PELUCHE50</strong></p>
+                    <p>Válido hasta agotar stock.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-danger">Comprar ahora</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="oferta2x1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-warning">
+                    <h5 class="modal-title">2x1 en Juegos de Mesa</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Lleva 2 juegos de mesa y paga solo 1. Aplican juegos seleccionados.</p>
+                    <p>Juegos incluidos: Monopoly, Jenga, Scrabble, Pictionary.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-warning">Ver productos</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="ofertaEnvio" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title">Envío Gratis</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Envío gratis a todo Chile en compras superiores a $50.000</p>
+                    <p>Válido para todas las regiones. Tiempo de entrega: 3-7 días hábiles.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-success">Seguir comprando</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>© 2026 Juguetería Juguemos Juntos - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

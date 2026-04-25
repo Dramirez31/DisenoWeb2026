@@ -1,0 +1,118 @@
+
+
+// ========== VARIABLES ==========
+$color-rojo: #dc3545;
+$color-amarillo: #ffc107;
+$color-azul: #0d6efd;
+$color-oscuro: #212529;
+$fuente-principal: 'Poppins', sans-serif;
+
+// ========== MIXINS ==========
+@mixin centrar-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin transition($propiedad, $tiempo) {
+    transition: $propiedad $tiempo ease;
+}
+
+// ========== VIDEO DE FONDO ==========
+.video-fondo {
+    position: relative;
+    height: 80vh;
+    overflow: hidden;
+    
+    video {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        min-width: 100%;
+        min-height: 100%;
+        transform: translate(-50%, -50%);
+        object-fit: cover;
+    }
+    
+    .contenido-video {
+        position: relative;
+        z-index: 2;
+        @include centrar-flex;
+        flex-direction: column;
+        height: 100%;
+        color: white;
+        text-align: center;
+        background: rgba(0,0,0,0.5);
+        
+        h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+    }
+}
+
+// ========== CLIP-PATH (requerido) ==========
+.seccion-clip-path {
+    background: linear-gradient(135deg, $color-rojo, $color-amarillo);
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+    padding: 4rem 2rem;
+    margin: 2rem 0;
+    
+    .clip-card {
+        background: rgba(255,255,255,0.2);
+        border-radius: 15px;
+        padding: 2rem;
+        margin: 1rem;
+        
+        .clip-icon {
+            font-size: 3rem;
+        }
+    }
+}
+
+// ========== ANIMACIÓN DE TARJETAS (requerido) ==========
+.tarjeta-animada {
+    @include transition(transform, 0.3s);
+    
+    &:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    
+    .precio {
+        color: $color-rojo;
+        font-size: 1.5rem;
+        font-weight: bold;
+    }
+}
+
+// ========== BOTÓN WHATSAPP ==========
+.btn-whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+    
+    img {
+        width: 60px;
+        @include transition(transform, 0.3s);
+        
+        &:hover {
+            transform: scale(1.1);
+        }
+    }
+}
+
+// ========== FORMULARIO ==========
+.formulario {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+// ========== NAVBAR SCROLL ==========
+.navbar-scroll {
+    background-color: $color-oscuro !important;
+    transition: all 0.3s ease;
+}

@@ -1,0 +1,86 @@
+.video-fondo {
+  position: relative;
+  height: 80vh;
+  overflow: hidden;
+}
+.video-fondo video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.video-fondo .contenido-video {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100%;
+  color: white;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+}
+.video-fondo .contenido-video h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.seccion-clip-path {
+  background: linear-gradient(135deg, #dc3545, #ffc107);
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+  padding: 4rem 2rem;
+  margin: 2rem 0;
+}
+.seccion-clip-path .clip-card {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  padding: 2rem;
+  margin: 1rem;
+}
+.seccion-clip-path .clip-card .clip-icon {
+  font-size: 3rem;
+}
+
+.tarjeta-animada {
+  transition: transform 0.3s ease;
+}
+.tarjeta-animada:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+.tarjeta-animada .precio {
+  color: #dc3545;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.btn-whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+}
+.btn-whatsapp img {
+  width: 60px;
+  transition: transform 0.3s ease;
+}
+.btn-whatsapp img:hover {
+  transform: scale(1.1);
+}
+
+.formulario {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-scroll {
+  background-color: #212529 !important;
+  transition: all 0.3s ease;
+}/*# sourceMappingURL=index.css.map */

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juguetería - Preguntas Frecuentes</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/reglas.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-danger">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-3" href="index.html">Juguetería "Juguemos Juntos"</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="catalogo.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="productos.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="promociones.html">Promociones</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link text-white active bg-warning rounded px-2" href="faq.html">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="ubicacion.html">Ubicación</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h1 class="text-center text-danger mb-4">Preguntas Frecuentes</h1>
+        <p class="text-center mb-5">Encuentra respuestas a las dudas más comunes</p>
+
+        <!-- Acordeón principal con todas las FAQs -->
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                ¿Cómo funcionan los envíos?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <p>Realizamos envíos a todo Costa Rica mediante Correos y Didi. Los tiempos de entrega son:</p>
+                                <ul>
+                                    <li>Región Metropolitana: 1-2 días hábiles</li>
+                                    <li>Regiones: 3-7 días hábiles</li>
+                                    <li>Envío gratis en compras superiores a $50.000</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                ¿Qué métodos de pago aceptan?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <p>Aceptamos:</p>
+                                <ul>
+                                    <li>Tarjetas de crédito (Visa, Mastercard, American Express)</li>
+                                    <li>Tarjetas de débito</li>
+                                    <li>Transferencia bancaria</li>
+                                    <li>Mercado Pago</li>
+                                    <li>WebPay</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                ¿Puedo cambiar o devolver un producto?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <p>Sí, tienes 30 días desde la compra para cambiar o devolver un producto. Condiciones:</p>
+                                <ul>
+                                    <li>✅ Producto en empaque original</li>
+                                    <li>✅ Sin uso</li>
+                                    <li>✅ Con boleta o factura</li>
+                                </ul>
+                                <p>Los cambios se pueden hacer en tienda física o por correo.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                ¿Tienen tienda física?
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <p>¡Sí! Tenemos 5 sucursales:</p>
+                                <ul>
+                                    <li>📍 San Jose </li>
+                                    <li>📍 Cartago </li>
+                                    <li>📍 Heredia </li>
+                                    <li>📍 Alajuela </li>
+                                    <li>📍 Guanacaste </li>
+                                </ul>
+                                <p>Horario: Lunes a Sábado 10:00 a 20:00 hrs.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                ¿Tienen juguetes para todas las edades?
+                            </button>
+                        </h2>
+                        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <p>Sí, tenemos juguetes para bebés desde 0 meses hasta adolescentes de 15 años. Todos nuestros productos indican la edad recomendada en la etiqueta.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                                ¿Tienen gift cards o tarjetas de regalo?
+                            </button>
+                        </h2>
+                        <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <p>¡Sí! Tenemos gift cards desde $10.000 hasta $200.000. Las puedes comprar en tienda física o en nuestra página web.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+                                ¿Cómo contacto con servicio al cliente?
+                            </button>
+                        </h2>
+                        <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <p>Puedes contactarnos a través de:</p>
+                                <ul>
+                                    <li>Teléfono: +56 2 1234 5678</li>
+                                    <li>WhatsApp: +56 9 1234 5678</li>
+                                    <li>Email: contacto@jugueteria.cl</li>
+                                    <li>Chat en vivo en nuestra página web</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
+                                 ¿Es seguro comprar en su sitio web?
+                            </button>
+                        </h2>
+                        <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                <p>100% seguro. Nuestro sitio cuenta con certificado SSL y todos los pagos son procesados mediante WebPay, el sistema más seguro de Costa Rica.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tooltip -->
+                <div class="text-center mt-5">
+                    <button type="button" class="btn btn-danger btn-lg" data-bs-toggle="tooltip" data-bs-placement="top" title="¿No encontraste lo que buscabas? ¡Contáctanos directamente!">
+                        ¿Más dudas? Contáctanos
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>© 2026 Juguetería Juguemos Juntos - Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl)
+        })
+    </script>
+</body>
+</html>

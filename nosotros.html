@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juguetería - Nosotros</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/reglas.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-danger">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-3" href="index.html">Juguetería "Juguemos Juntos"</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="catalogo.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="productos.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="promociones.html">Promociones</a></li>
+                    <li class="nav-item"><a class="nav-link text-white active bg-warning rounded px-2" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="faq.html">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="ubicacion.html">Ubicación</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner con clip-path -->
+    <div class="seccion-clip-path text-center">
+        <div class="container">
+            <h1 class="text-center text-danger mb-4">¿Quiénes somos?</h1>
+            <p class="fs-4 text-gray">Más de 10 años haciendo felices a los niños de Costa Rica</p>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <div class="row">
+            <div class="col-md-6">
+                <h2 class="text-danger">Nuestra historia</h2>
+                <p>Juguetería "Juguemos Juntos" nació en 2014 con un sueño: llevar alegría y aprendizaje a cada hogar costarricense. Comenzamos como una pequeña tienda de barrio y hoy somos una de las jugueterías más queridas del país.</p>
+                <p>Nos especializamos en juguetes educativos, didácticos y tradicionales, porque creemos que jugar es la mejor forma de aprender.</p>
+                <p>¡Ven a conocernos y descubre por qué somos los favoritos de las familias!</p>
+                
+                <!-- Tooltip -->
+                <button type="button" class="btn btn-danger mt-3" data-bs-toggle="tooltip" data-bs-placement="right" title="¡Te esperamos con un 10% de descuento en tu primera compra!">
+                    Descuento de bienvenida
+                </button>
+            </div>
+            <div class="col-md-6">
+                <img src="https://www.dondeir.com/wp-content/uploads/2020/12/donde-comprar-juguetes-en-linea-jugueterias.jpg" class="img-fluid rounded shadow" alt="Nuestra tienda">
+            </div>
+        </div>
+
+        <!-- Misión, Visión, Valores con tarjetas -->
+        <h2 class="text-center text-danger mt-5 mb-4">Nuestros pilares</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 text-center tarjeta-animada">
+                    <div class="card-body">
+                        <div class="display-1">🎯</div>
+                        <h3>Misión</h3>
+                        <p>Entregar juguetes de calidad que fomenten el desarrollo, la creatividad y la felicidad de los niños.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 text-center tarjeta-animada">
+                    <div class="card-body">
+                        <div class="display-1">👁️</div>
+                        <h3>Visión</h3>
+                        <p>Ser la juguetería líder en Costa Rica, reconocida por nuestra calidad y servicio al cliente.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 text-center tarjeta-animada">
+                    <div class="card-body">
+                        <div class="display-1">⭐</div>
+                        <h3>Valores</h3>
+                        <p>Honestidad, respeto, pasión por los niños y compromiso con la comunidad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Acordeón: Historia de la empresa -->
+        <h2 class="text-center text-danger mt-5 mb-4">📖 Más sobre nosotros</h2>
+        <div class="accordion" id="accordionHistoria">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#historia1">
+                        🏆 Nuestros logros
+                    </button>
+                </h2>
+                <div id="historia1" class="accordion-collapse collapse show" data-bs-parent="#accordionHistoria">
+                    <div class="accordion-body">
+                        <ul>
+                            <li>🌟 Mejor juguetería del año 2022 y 2023 (Premio Nacional del Consumidor)</li>
+                            <li>🌟 Más de 50,000 clientes satisfechos</li>
+                            <li>🌟 5 sucursales en Costa Rica y regiones</li>
+                            <li>🌟 Certificación de juguetes seguros (ISO 8124)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#historia2">
+                        🤝 Responsabilidad social
+                    </button>
+                </h2>
+                <div id="historia2" class="accordion-collapse collapse" data-bs-parent="#accordionHistoria">
+                    <div class="accordion-body">
+                        <p>Cada año donamos juguetes a más de 1,000 niños de escasos recursos. Además, realizamos talleres gratuitos de reciclaje de juguetes y fomentamos el juego responsable.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#historia3">
+                        🌱 Compromiso ambiental
+                    </button>
+                </h2>
+                <div id="historia3" class="accordion-collapse collapse" data-bs-parent="#accordionHistoria">
+                    <div class="accordion-body">
+                        <p>Usamos empaques 100% reciclables y promovemos juguetes fabricados con materiales sustentables. ¡Cuidamos el planeta para los niños del futuro!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Equipo de trabajo (tarjetas) -->
+        <h2 class="text-center text-danger mt-5 mb-4">Nuestro equipo</h2>
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <div class="card text-center">
+                    <img src="https://img.freepik.com/foto-gratis/mujer-joven-hermosa-sueter-rosa-calido-aspecto-natural-sonriente-retrato-aislado-cabello-largo_285396-896.jpg?semt=ais_hybrid&w=740&q=80" class="card-img-top rounded-circle mt-3" style="width: 150px; margin: 0 auto;">
+                    <div class="card-body">
+                        <h5>María González</h5>
+                        <p class="text-muted">Fundadora y Gerente</p>
+                        <span class="badge bg-danger">15 años experiencia</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card text-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVQaR81XW4Zqw1HjsmeSdD9bsi3dW1ovbuIA&s" class="card-img-top rounded-circle mt-3" style="width: 150px; margin: 0 auto;">
+                    <div class="card-body">
+                        <h5>Carlos Pérez</h5>
+                        <p class="text-muted">Jefe de Ventas</p>
+                        <span class="badge bg-danger">10 años experiencia</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card text-center">
+                    <img src="https://media.glamour.mx/photos/6723fc5b8852b44eefcc3538/4:3/w_2000,h_1500,c_limit/como-ser-una-mujer-segura-de-si-misma-demuestra-amor-propio.jpg" class="card-img-top rounded-circle mt-3" style="width: 150px; margin: 0 auto;">
+                    <div class="card-body">
+                        <h5>Ana Soto</h5>
+                        <p class="text-muted">Atención al Cliente</p>
+                        <span class="badge bg-danger">8 años experiencia</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="card text-center">
+                    <img src="https://media.gq.com.mx/photos/67e2e0ced89a1ddf0a935ad1/master/w_2560%2Cc_limit/Hombres%2520alfa.jpg" class="card-img-top rounded-circle mt-3" style="width: 150px; margin: 0 auto;">
+                    <div class="card-body">
+                        <h5>Pedro López</h5>
+                        <p class="text-muted">Logística</p>
+                        <span class="badge bg-danger">12 años experiencia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>© 2026 Juguetería Juguemos Juntos - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl)
+        })
+    </script>
+</body>
+</html>

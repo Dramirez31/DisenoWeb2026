@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juguetería - Ubicación</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/reglas.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-danger">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-3" href="index.html">Juguetería "Juguemos Juntos"</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="catalogo.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="productos.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="promociones.html">Promociones</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="faq.html">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link text-white active bg-warning rounded px-2" href="ubicacion.html">Ubicación</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h1 class="text-center text-danger mb-4">Nuestras sucursales</h1>
+        <p class="text-center mb-5">¡Te esperamos en nuestras tiendas físicas!</p>
+
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card tarjeta-animada">
+                    <div class="card-header bg-danger text-white text-center">
+                        <h5>Sucursal San Jose</h5>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>Dirección:</strong> San Jose Centro</p>
+                        <p><strong>Horario:</strong> Lun-Sáb 10:00-20:00</p>
+                        <p><strong>Teléfono:</strong> +56 2 1234 5678</p>
+                        <button class="btn btn-outline-danger w-100" data-bs-toggle="modal" data-bs-target="#mapaProvidencia">Ver mapa</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card tarjeta-animada">
+                    <div class="card-header bg-danger text-white text-center">
+                        <h5>Sucursal Cartago</h5>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>Dirección:</strong> Cartago Centro</p>
+                        <p><strong>Horario:</strong> Lun-Sáb 10:00-20:00</p>
+                        <p><strong>Teléfono:</strong> +56 2 2345 6789</p>
+                        <button class="btn btn-outline-danger w-100" data-bs-toggle="modal" data-bs-target="#mapaCondes">Ver mapa</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card tarjeta-animada">
+                    <div class="card-header bg-danger text-white text-center">
+                        <h5> Sucursal Alajuela</h5>
+                    </div>
+                    <div class="card-body">
+                        <p><strong>Dirección:</strong> Alajuela Centro</p>
+                        <p><strong>Horario:</strong> Lun-Sáb 10:00-20:00</p>
+                        <p><strong>Teléfono:</strong> +56 32 1234 567</p>
+                        <button class="btn btn-outline-danger w-100" data-bs-toggle="modal" data-bs-target="#mapaVina">Ver mapa</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAPA GOOGLE FULL-WIDTH (requerido) -->
+    <h2 class="text-center text-danger mb-4">Encuéntranos en Google Maps</h2>
+    <div class="mapa-full">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d413.0905875881412!2d-84.07697420977178!3d9.933780027719873!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2scr!4v1777085489972!5m2!1ses!2scr" 
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <!-- MODALES con mapas pequeños -->
+    <div class="modal fade" id="mapaProvidencia" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title">Sucursal San Jose</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d413.0905875881412!2d-84.07697420977178!3d9.933780027719873!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2scr!4v1777085489972!5m2!1ses!2scr" width="100%" height="300" style="border:0;" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="mapaCondes" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title">Sucursal Cartago</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d982.7078450748589!2d-83.92097448702609!3d9.864510156455449!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2scr!4v1777085773835!5m2!1ses!2scr" width="100%" height="300" style="border:0;" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="mapaVina" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title">Sucursal Alajuela</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d694.5569263383588!2d-84.21307424274899!3d10.016254996850476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2scr!4v1777085878304!5m2!1ses!2scr" width="100%" height="300" style="border:0;" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>© 2026 Juguetería Juguemos Juntos - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

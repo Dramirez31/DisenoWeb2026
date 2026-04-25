@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juguetería - Productos Destacados</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/reglas.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-danger">
+        <div class="container">
+            <a class="navbar-brand text-white fw-bold fs-3" href="index.html">Juguetería "Juguemos Juntos"</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="catalogo.html">Catálogo</a></li>
+                    <li class="nav-item"><a class="nav-link text-white active bg-warning rounded px-2" href="productos.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="promociones.html">Promociones</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="faq.html">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="ubicacion.html">Ubicación</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h1 class="text-center text-danger mb-4">Productos Destacados del Mes</h1>
+        <p class="text-center mb-5">Los productos más vendidos y mejor calificados por nuestros clientes</p>
+
+        <!-- Tabla de precios detallada -->
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped table-hover">
+                <thead class="table-danger">
+                    <tr class="text-center">
+                        <th>#</th>
+                        <th>Imagen</th>
+                        <th>Producto</th>
+                        <th>Categoría</th>
+                        <th>Precio Normal</th>
+                        <th>Precio Oferta</th>
+                        <th>Descuento</th>
+                        <th>Stock</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="text-center">1</td>
+                        <td class="text-center">🐻</td>
+                        <td>Osito Teddy Gigante</td>
+                        <td>Peluches</td>
+                        <td class="text-decoration-line-through">$29.990</td>
+                        <td class="text-danger fw-bold">$19.990</td>
+                        <td class="text-success">33% OFF</td>
+                        <td>25 unidades</td>
+                        <td class="text-center"><button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#prod1">Ver</button></td>
+                    </tr>
+                    <tr>
+                        <td class="text-center">2</td>
+                        <td class="text-center">🏎️</td>
+                        <td>Auto RC Veloz</td>
+                        <td>Vehículos</td>
+                        <td class="text-decoration-line-through">$49.990</td>
+                        <td class="text-danger fw-bold">$39.990</td>
+                        <td class="text-success">20% OFF</td>
+                        <td>12 unidades</td>
+                        <td class="text-center"><button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#prod2">Ver</button></td>
+                    </tr>
+                    <tr>
+                        <td class="text-center">3</td>
+                        <td class="text-center">👧</td>
+                        <td>Muñeca Interactiva</td>
+                        <td>Muñecas</td>
+                        <td class="text-decoration-line-through">$59.990</td>
+                        <td class="text-danger fw-bold">$45.990</td>
+                        <td class="text-success">23% OFF</td>
+                        <td>8 unidades</td>
+                        <td class="text-center"><button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#prod3">Ver</button></td>
+                    </tr>
+                    <tr>
+                        <td class="text-center">4</td>
+                        <td class="text-center">🧱</td>
+                        <td>LEGO Creator 800pz</td>
+                        <td>Construcción</td>
+                        <td class="text-decoration-line-through">$69.990</td>
+                        <td class="text-danger fw-bold">$59.990</td>
+                        <td class="text-success">14% OFF</td>
+                        <td>5 unidades</td>
+                        <td class="text-center"><button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#prod4">Ver</button></td>
+                    </tr>
+                    <tr>
+                        <td class="text-center">5</td>
+                        <td class="text-center">🎨</td>
+                        <td>Kit de Pintura Profesional</td>
+                        <td>Arte</td>
+                        <td class="text-decoration-line-through">$19.990</td>
+                        <td class="text-danger fw-bold">$12.990</td>
+                        <td class="text-success">35% OFF</td>
+                        <td>40 unidades</td>
+                        <td class="text-center"><button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#prod5">Ver</button></td>
+                    </tr>
+                    <tr>
+                        <td class="text-center">6</td>
+                        <td class="text-center">🤖</td>
+                        <td>Robot Programable</td>
+                        <td>Tecnología</td>
+                        <td class="text-decoration-line-through">$129.990</td>
+                        <td class="text-danger fw-bold">$99.990</td>
+                        <td class="text-success">23% OFF</td>
+                        <td>3 unidades</td>
+                        <td class="text-center"><button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#prod6">Ver</button></td>
+                    </tr>
+                    <tr>
+                        <td class="text-center">7</td>
+                        <td class="text-center">🚂</td>
+                        <td>Tren Eléctrico</td>
+                        <td>Vehículos</td>
+                        <td class="text-decoration-line-through">$89.990</td>
+                        <td class="text-danger fw-bold">$69.990</td>
+                        <td class="text-success">22% OFF</td>
+                        <td>6 unidades</td>
+                        <td class="text-center"><button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#prod7">Ver</button></td>
+                    </tr>
+                    <tr>
+                        <td class="text-center">8</td>
+                        <td class="text-center">📚</td>
+                        <td>Biblioteca Infantil 10 libros</td>
+                        <td>Libros</td>
+                        <td class="text-decoration-line-through">$39.990</td>
+                        <td class="text-danger fw-bold">$29.990</td>
+                        <td class="text-success">25% OFF</td>
+                        <td>18 unidades</td>
+                        <td class="text-center"><button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#prod8">Ver</button></td>
+                    </tr>
+                </tbody>
+                <tfoot class="table-secondary">
+                    <tr>
+                        <td colspan="6" class="text-end fw-bold">Total de productos destacados:</td>
+                        <td colspan="3">8 productos en oferta</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+        <!-- LISTA DE PRODUCTOS MÁS VENDIDOS (cuadro de lista requerido) -->
+        <h2 class="text-center mt-5 mb-4">Top 10 Más Vendidos </h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="list-group">
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        🥇 Osito Teddy Gigante
+                        <span class="badge bg-danger rounded-pill">1,234 ventas</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        🥈 Auto a Control Remoto
+                        <span class="badge bg-danger rounded-pill">987 ventas</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        🥉 Muñeca Interactiva
+                        <span class="badge bg-danger rounded-pill">876 ventas</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        4️⃣ LEGO Creator
+                        <span class="badge bg-danger rounded-pill">654 ventas</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        5️⃣ Rompecabezas 1000pz
+                        <span class="badge bg-danger rounded-pill">543 ventas</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        6️⃣ Robot Programable
+                        <span class="badge bg-danger rounded-pill">432 ventas</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        7️⃣ Kit de Pintura
+                        <span class="badge bg-danger rounded-pill">398 ventas</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        8️⃣ Tren Eléctrico
+                        <span class="badge bg-danger rounded-pill">321 ventas</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        9️⃣ Juego de Mesa Monopoly
+                        <span class="badge bg-danger rounded-pill">287 ventas</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                        🔟 Pelota Saltarina
+                        <span class="badge bg-danger rounded-pill">245 ventas</span>
+                    </li>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODALES -->
+    <div class="modal fade" id="prod1" tabindex="-1">
+        <div class="modal-dialog"><div class="modal-content"><div class="modal-header bg-danger text-white"><h5 class="modal-title">Osito Teddy Gigante</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Peluche gigante de 1 metro. Material hipoalergénico. Ideal para regalar.</p><p><strong>Precio oferta: $19.990</strong></p></div><div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><button type="button" class="btn btn-danger">Comprar</button></div></div></div>
+    </div>
+    <div class="modal fade" id="prod2" tabindex="-1">
+        <div class="modal-dialog"><div class="modal-content"><div class="modal-header bg-danger text-white"><h5 class="modal-title">Auto RC Veloz</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Auto a control remoto con luces LED. Velocidad máxima 30km/h.</p><p><strong>Precio oferta: $39.990</strong></p></div><div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><button type="button" class="btn btn-danger">Comprar</button></div></div></div>
+    </div>
+    <div class="modal fade" id="prod3" tabindex="-1">
+        <div class="modal-dialog"><div class="modal-content"><div class="modal-header bg-danger text-white"><h5 class="modal-title">Muñeca Interactiva</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Muñeca que habla, canta y llora. Incluye accesorios.</p><p><strong>Precio oferta: $45.990</strong></p></div><div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><button type="button" class="btn btn-danger">Comprar</button></div></div></div>
+    </div>
+    <div class="modal fade" id="prod4" tabindex="-1">
+        <div class="modal-dialog"><div class="modal-content"><div class="modal-header bg-danger text-white"><h5 class="modal-title">LEGO Creator 800pz</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Set LEGO de 800 piezas. Construye 3 modelos diferentes.</p><p><strong>Precio oferta: $59.990</strong></p></div><div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><button type="button" class="btn btn-danger">Comprar</button></div></div></div>
+    </div>
+    <div class="modal fade" id="prod5" tabindex="-1">
+        <div class="modal-dialog"><div class="modal-content"><div class="modal-header bg-danger text-white"><h5 class="modal-title">Kit de Pintura Profesional</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Kit completo con 50 colores, pinceles y lienzo.</p><p><strong>Precio oferta: $12.990</strong></p></div><div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><button type="button" class="btn btn-danger">Comprar</button></div></div></div>
+    </div>
+    <div class="modal fade" id="prod6" tabindex="-1">
+        <div class="modal-dialog"><div class="modal-content"><div class="modal-header bg-danger text-white"><h5 class="modal-title">Robot Programable</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Robot educativo programable mediante app. Aprende robótica.</p><p><strong>Precio oferta: $99.990</strong></p></div><div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><button type="button" class="btn btn-danger">Comprar</button></div></div></div>
+    </div>
+    <div class="modal fade" id="prod7" tabindex="-1">
+        <div class="modal-dialog"><div class="modal-content"><div class="modal-header bg-danger text-white"><h5 class="modal-title">Tren Eléctrico</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Tren eléctrico con vías y control remoto. Incluye sonidos.</p><p><strong>Precio oferta: $69.990</strong></p></div><div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><button type="button" class="btn btn-danger">Comprar</button></div></div></div>
+    </div>
+    <div class="modal fade" id="prod8" tabindex="-1">
+        <div class="modal-dialog"><div class="modal-content"><div class="modal-header bg-danger text-white"><h5 class="modal-title">Biblioteca Infantil 10 libros</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p>Colección de 10 libros infantiles ilustrados. Para edades 3-7 años.</p><p><strong>Precio oferta: $29.990</strong></p></div><div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button><button type="button" class="btn btn-danger">Comprar</button></div></div></div>
+    </div>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>© 2026 Juguetería Juguemos Juntos - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

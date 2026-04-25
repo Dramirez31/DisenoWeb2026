@@ -1,0 +1,47 @@
+/* reglas.css - Media Queries para Samsung Galaxy S8 (360x740) */
+
+@media (max-width: 480px) {
+    /* Ajustar video de fondo */
+    .video-fondo {
+        height: 50vh;
+    }
+    
+    .video-fondo .contenido-video h1 {
+        font-size: 1.5rem;
+    }
+    
+    .video-fondo .contenido-video p {
+        font-size: 1rem;
+    }
+    
+    /* Ajustar títulos */
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    /* Ajustar tarjetas */
+    .tarjeta-animada {
+        margin-bottom: 1rem;
+    }
+    
+    /* Ajustar tabla - scroll horizontal */
+    .table-responsive {
+        overflow-x: auto;
+    }
+    
+    /* Ajustar clip-path */
+    .seccion-clip-path {
+        clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%);
+        padding: 2rem 1rem;
+    }
+    
+    /* Botón WhatsApp más pequeño */
+    .btn-whatsapp img {
+        width: 45px;
+    }
+    
+    /* Ajustar formulario */
+    .formulario {
+        padding: 1rem;
+    }
+}
